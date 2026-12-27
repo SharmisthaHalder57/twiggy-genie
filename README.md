@@ -2,6 +2,12 @@
 
 Food ordering from any MCP client, or from the Genie web chat. One Next.js app holds the commerce API, the MCP server and the web agent.
 
+**Live app:** https://twiggy-genie-psi-plum.vercel.app
+
+**MCP endpoint:** https://twiggy-genie-psi-plum.vercel.app/mcp
+
+**Test token:** send a POST request to https://twiggy-genie-psi-plum.vercel.app/api/eval/token with `{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}`
+
 ## Run locally
 
 ```bash
